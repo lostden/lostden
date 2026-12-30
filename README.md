@@ -16,10 +16,15 @@ I used the Heat Atlas data to build [Ten Pins](https://lostden.github.io/ten-pin
 
 ### Slow coloring of graphs
 
-I directed five open research projects on the game. OpenAI Codex (GPT-6) developed the mathematical arguments, wrote the preprints and formalized the results in Lean. Each repository includes the paper and its proof files.
+I directed ten open research projects on the game. OpenAI Codex (GPT-6) developed the mathematical arguments, wrote the preprints and formalized the results in Lean. Each repository includes the paper and its proof files.
 
 - [The minimum slow-coloring score of a 2-tree](https://github.com/lostden/slow-coloring-two-trees)
 - [A sharp threshold for minimum slow coloring of k-trees](https://github.com/lostden/slow-coloring-clique-threshold)
 - [Slow coloring of complete bipartite graphs with one fixed part](https://github.com/lostden/slow-coloring-bipartite)
 - [The order of the gap in balanced bipartite slow coloring](https://github.com/lostden/slow-coloring-gap)
 - [Weighted slow coloring and three forbidden induced subgraphs](https://github.com/lostden/weighted-slow-coloring)
+- [Linear relations and the gap in multipartite slow coloring](https://github.com/lostden/slow-coloring-multipartite)
+- [Sharp slow-coloring bounds from a proper coloring](https://github.com/lostden/slow-coloring-triples)
+- [Weighted slow coloring of forests](https://github.com/lostden/slow-coloring-weighted-forests)
+- [Rational approximation and the slow-coloring gap](https://github.com/lostden/slow-coloring-rational-approximation)
+- [The sharp gap and maximizing splits in bipartite slow coloring](https://github.com/lostden/slow-coloring-sharp-gap)
